@@ -43,6 +43,8 @@ nav:
   - Getting Started:
     - Environment Setup: modules/module0_setup.md
     - GitHub & Copilot: modules/module1_git.md
+    - Everything is an Object: modules/module1_objects.md
+    - "The Detective: Debugging": modules/module1_debugging.md
   - Core Curriculum:
     - "Module 2: Subsystems": modules/module2_subsystems.md
     - "Module 3: Commands": modules/module3_commands.md
@@ -53,3 +55,4 @@ nav:
   - Resources:
     - FROGlib Documentation: https://frog3160.github.io/FROGlib/
     - AdvantageScope: resources/telemetry.md
+    - Copilot Prompt Book: resources/copilot_prompts.md

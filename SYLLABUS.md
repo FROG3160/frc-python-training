@@ -8,17 +8,25 @@ This course is designed to take a student from zero programming knowledge to bei
 1.  **Environment Setup**
     *   Installing VS Code and Python.
     *   Using the Terminal.
-2.  **Variables & Data Types**
+2.  **Everything is an Object (Interactive Python)**
+    *   Using the REPL (Python Shell).
+    *   Proving that Strings, Floats, and Integers have methods (`dir()`, `type()`).
+    *   *Exercise:* Exploring a `PhotonTrackedTarget` object in the shell.
+3.  **Variables & Data Types**
     *   Storing numbers (Int, Float), text (String), and logic (Bool).
     *   *Exercise:* Calculating motor speeds based on percentages.
-3.  **Control Flow**
+4.  **Control Flow**
     *   `if`/`elif`/`else` for decision making.
     *   `for` and `while` loops.
     *   *Exercise:* Filtering sensor readings.
-4.  **Functions**
+5.  **The Detective: Debugging**
+    *   Using the VS Code Debugger.
+    *   Setting Breakpoints and watching variables.
+    *   Using the Debug Console to change robot state live.
+6.  **Functions**
     *   Writing reusable code blocks.
     *   Parameters and return values.
-5.  **Classes & Objects (OOP)**
+7.  **Classes & Objects (OOP)**
     *   Understanding `self`.
     *   Attributes (state) and Methods (behavior).
     *   *Exercise:* Creating a simple `Motor` class.
