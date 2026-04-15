@@ -1,0 +1,7 @@
+pytest==8.1.1
+pytest-mock==3.14.0
+numpy
+photonlibpy
+robotpy-commands-v2
+# Install FROGlib directly from the team's repository
+FROGlib @ git+https://github.com/FROG3160/FROGlib.git@main

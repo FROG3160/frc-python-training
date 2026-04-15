@@ -1,0 +1,55 @@
+site_name: FROG 3160 Python Training
+site_url: https://frog3160.github.io/training/
+repo_url: https://github.com/FROG3160/2026-rebuilt
+repo_name: FROG3160/2026-rebuilt
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: light green
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Environment Setup: modules/module0_setup.md
+    - GitHub & Copilot: modules/module1_git.md
+  - Core Curriculum:
+    - "Module 2: Subsystems": modules/module2_subsystems.md
+    - "Module 3: Commands": modules/module3_commands.md
+    - "Module 4: Vision": modules/module4_vision.md
+  - Advanced:
+    - "Module 5: Integration": modules/module5_integration.md
+    - "Module 6: Pathfinding": modules/module6_pathfinding.md
+  - Resources:
+    - FROGlib Documentation: https://frog3160.github.io/FROGlib/
+    - AdvantageScope: resources/telemetry.md

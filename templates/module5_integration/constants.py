@@ -1,0 +1,6 @@
+class Controller:
+    DRIVER_CONTROLLER_PORT = 0
+    DEADBAND = 0.1
+    DEBOUNCE_PERIOD = 0.1
+    TRANSLATION_SLEW = 0.0
+    ROT_SLEW = 0.0
